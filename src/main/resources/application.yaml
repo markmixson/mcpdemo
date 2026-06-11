@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: mcpdemo
+  ai:
+    openai:
+      api-key: ${MCPDEMO_API_KEY}
+      base-url: ${MCPDEMO_BASE_URL}
+      chat:
+        model: ${MCPDEMO_MODEL}
+    mcp:
+      client:
+        toolcallback:
+          enabled: true
+      server:
+        expose-mcp-client-tools: true
+        protocol: STREAMABLE
+        annotation-scanner:
+          enabled: true
+

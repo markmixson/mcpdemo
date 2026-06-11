@@ -1,0 +1,38 @@
+# EditorConfig for Google Java Style Rules
+# For details see: https://editorconfig.org
+
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.java]
+indent_style = space
+indent_size = 2
+continuation_indent_size = 4
+max_line_length = 100
+
+# JetBrains IntelliJ IDEA Specific Overrides (Optional)
+# Matches Google's exact indentation and wrapping rules inside IntelliJ
+[*.java]
+ij_java_blank_lines_after_imports = 1
+ij_java_blank_lines_before_package = 0
+ij_java_use_single_class_imports = true
+ij_java_insert_inner_class_imports = false
+ij_java_class_count_to_use_import_on_demand = 999
+ij_java_names_count_to_use_import_on_demand = 999
+
+[*.json]
+indent_style = space
+indent_size = 2
+continuation_indent_size = 4
+max_line_length = 100
+
+[*.yaml]
+indent_style = space
+indent_size = 2
+continuation_indent_size = 4
+max_line_length = 100
